@@ -8,4 +8,8 @@ public class Calculadora {
         this.num1=num1;
         this.num2=num2;
     }
+
+    public double sumar(){
+        return num1+num2;
+    }
 }
