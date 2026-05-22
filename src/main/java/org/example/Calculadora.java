@@ -18,4 +18,11 @@ public class Calculadora {
 
 
     }
+    public double multiplicar() {
+        return num1*num2;
+    }
 }
+//  git remote add origin https:
+/*// ikersolbur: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@github.com
+/ikersolbur/git-02-b-may-2026.git
+*/
