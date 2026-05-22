@@ -18,4 +18,7 @@ public class Calculadora {
 
 
     }
+    public double multiplicar() {
+        return num1*num2;
+    }
 }
